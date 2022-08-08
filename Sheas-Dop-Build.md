@@ -8,6 +8,6 @@
 2. 将解压得到的 Clash-Windows.exe 重命名为 Dopping-Clash.exe
 3. 将 Dopping-Clash.exe，config.yaml 和 Country.mmdb 配置文件放置在 Sheas-Dop.exe 的生成目录下
 
-## 3. 构建 Sheas-Dop.exe
+## 2. 构建 Sheas-Dop.exe
 1. 还原 Sheas-Dop 项目所需的 Nuget 包
 2. 编译 Sheas-Dop 项目并生成即可
