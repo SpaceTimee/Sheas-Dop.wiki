@@ -6,7 +6,7 @@
 ## 1. 填充 Dopping-Clash.exe 及其配置文件
 1. 将下载的 Clash (Clash-Windows.zip) 解压
 2. 将解压得到的 Clash-Windows.exe 重命名为 Dopping-Clash.exe
-3. 将 Dopping-Clash.exe，config.yaml 和 Country.mmdb 配置文件放置在 Sheas-Dop.exe 的生成目录下
+3. 将 Dopping-Clash.exe，config.yaml，wintun.dll 和 Country.mmdb 配置文件放置在 Sheas-Dop.exe 的生成目录下
 
 ## 2. 构建 Sheas-Dop.exe
 1. 还原 Sheas-Dop 项目所需的 Nuget 包
