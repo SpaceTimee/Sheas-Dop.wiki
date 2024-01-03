@@ -8,6 +8,11 @@
 2. 将解压得到的 mihomo-windows-amd64.exe 重命名为 Dopping-Clash.exe
 3. 将 Dopping-Clash.exe，config.yaml 和 Country.mmdb 配置文件放置在 Sheas-Dop.exe 的生成目录下
 
-## 2. 构建 Sheas-Dop.exe
+## 2. 获取 Sheas-Core.dll & Ona-Core.dll
+1. 下载克隆文件对应版本的 Sheas Dop Setup.exe 并运行
+2. 在安装目录下找到 Sheas-Core.dll 和 Ona-Core.dll
+3. 在 Sheas-Dop 项目的依赖项中引用这些文件
+
+## 3. 构建 Sheas-Dop.exe
 1. 还原 Sheas-Dop 项目所需的 Nuget 包
 2. 编译 Sheas-Dop 项目并生成即可
